@@ -13,8 +13,10 @@ The following profiles and have been defined for this implementation guide.
 <br />
 
 ### Other Profiles Used
-In addition to the profiles defined in this implementation guide, the following profiles defined elsewhere are used by AU Encounter Record Summary. These profiles are the target of a *Must Support* reference element in an AU Encounter Record Summary profile:
+In addition to the profiles defined in this implementation guide, the following profiles defined elsewhere are used by AU Encounter Record Summary. These profiles are the target of a *Must Support* reference element in an AU Encounter Record Summary profile, or a data type profile used in a *Must Support* reference target:
+* [AU Australian Business Number](https://hl7.org.au/fhir/StructureDefinition-au-australianbusinessnumber.html)
 * [AU Base Diagnostic Imaging Result](https://build.fhir.org/ig/hl7au/au-fhir-base/en/StructureDefinition-au-imagingresult.html)
+* [AU Base Dosage](https://hl7.org.au/fhir/StructureDefinition-au-dosage.html)
 * [AU Core AllergyIntolerance](https://build.fhir.org/ig/hl7au/au-fhir-core/en/StructureDefinition-au-core-allergyintolerance.html)
 * [AU Core Condition](https://build.fhir.org/ig/hl7au/au-fhir-core/en/StructureDefinition-au-core-condition.html)
 * [AU Core DiagnosticReport](https://build.fhir.org/ig/hl7au/au-fhir-core/en/StructureDefinition-au-core-diagnosticreport.html)
@@ -29,6 +31,12 @@ In addition to the profiles defined in this implementation guide, the following 
 * [AU Core PractitionerRole](https://build.fhir.org/ig/hl7au/au-fhir-core/en/StructureDefinition-au-core-practitionerrole.html)
 * [AU Core Procedure](https://build.fhir.org/ig/hl7au/au-fhir-core/en/StructureDefinition-au-core-procedure.html)
 * [AU Core RelatedPerson](https://build.fhir.org/ig/hl7au/au-fhir-core/en/StructureDefinition-au-core-relatedperson.html)
+* [AU DVA Number](https://hl7.org.au/fhir/StructureDefinition-au-dvanumber.html)
+* [AU HPI-I](https://hl7.org.au/fhir/StructureDefinition-au-hpii.html)
+* [AU HPI-O](https://hl7.org.au/fhir/StructureDefinition-au-hpio.html)
+* [AU IHI](https://hl7.org.au/fhir/StructureDefinition-au-ihi.html)
+* [AU Medicare Card Number](https://hl7.org.au/fhir/StructureDefinition-au-medicarecardnumber.html)
+* [AU Medicare Provider Number](https://hl7.org.au/fhir/StructureDefinition-au-medicareprovidernumber.html)
 
 
 ### Extensions
