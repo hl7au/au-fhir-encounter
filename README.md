@@ -1,6 +1,6 @@
 # AU Encounter Record Summary FHIR Implementation Guide
 
-The goal of [AU Encounter Record Summary](http://build.fhir.org/ig/hl7au/au-fhir-encounter/) is to specify how to represent and exchange encounter information in HL7 FHIR within the Australian healthcare context, supporting consumers and their healthcare providers with timely access to relevant encounter specific information to enable effective coordination and continuity of care.
+The goal of [AU Encounter Record Summary](http://build.fhir.org/ig/hl7au/au-fhir-encounter/) is to support the exchange of a summary of an encounter record in HL7 FHIR within the Australian healthcare context, supporting consumers and their healthcare providers with timely and current access to relevant encounter information for a specific purpose to enable effective coordination of care.
 
 ## Did you find an error?
 If it's a specification error please search the issues list in [GitHub](https://github.com/hl7au/au-fhir-encounter/issues) to ensure the error was not already reported. If the error hasn't been reported you can use [create a new issue](https://github.com/hl7au/au-fhir-encounter/issues/new).
