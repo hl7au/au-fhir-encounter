@@ -38,3 +38,8 @@ Thumbs.db
 *.bak
 build.bat
 publisher.jar
+
+# Standard IG Publisher scripts
+#####################
+*.sh
+*.bat
