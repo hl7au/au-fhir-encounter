@@ -23,7 +23,6 @@ input-cache/
 /node_modules
 /terms
 
-
 # Windows generated files #
 ###########################
 Thumbs.db
@@ -39,7 +38,7 @@ Thumbs.db
 build.bat
 publisher.jar
 
-# Standard IG Publisher scripts
+# Shell and batch scripts
 #####################
 *.sh
 *.bat
