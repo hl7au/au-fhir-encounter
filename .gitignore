@@ -23,7 +23,6 @@ input-cache/
 /node_modules
 /terms
 
-
 # Windows generated files #
 ###########################
 Thumbs.db
@@ -38,3 +37,8 @@ Thumbs.db
 *.bak
 build.bat
 publisher.jar
+
+# Shell and batch scripts
+#####################
+*.sh
+*.bat
